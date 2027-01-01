@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "il.co.pricehub/pricehub",
+  "title": "PriceHub Israel — Live Electronics & Eilat VAT-Free Prices",
+  "description": "Live Israeli electronics prices across 17 categories: ILS, Eilat 0% VAT, warranty & price drops.",
+  "version": "1.0.0",
+  "websiteUrl": "https://pricehub.co.il",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pricehub.co.il/mcp"
+    }
+  ]
+}

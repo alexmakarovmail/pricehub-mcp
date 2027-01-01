@@ -1,0 +1,13 @@
+{
+  "name": "pricehub-israel",
+  "version": "1.0.0",
+  "description": "Live Israeli electronics prices across 17 categories, 110+ stores, verified Eilat 0% VAT deals, official vs. parallel warranty, and daily price drops via the public PriceHub remote MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "pricehub": {
+      "description": "Public read-only PriceHub Israel remote MCP server (Streamable HTTP, no auth required)",
+      "httpUrl": "https://pricehub.co.il/mcp",
+      "timeout": 30000
+    }
+  }
+}
