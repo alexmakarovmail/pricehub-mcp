@@ -4,6 +4,8 @@
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-il.co.pricehub%2Fpricehub-10B981)](https://registry.modelcontextprotocol.io/v0/servers?search=pricehub)
 [![Glama MCP Connector](https://img.shields.io/badge/Glama-MCP%20Connector-6366F1)](https://glama.ai/mcp/connectors/il.co.pricehub/pricehub)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexmakarovmail-pricehub-mcp-37c1e1d1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexmakarovmail-pricehub-mcp-37c1e1d1)
+
 
 Official documentation and client configurations for the public, read-only remote **Model Context Protocol (MCP)** server of [**PriceHub Israel**](https://pricehub.co.il).
 
